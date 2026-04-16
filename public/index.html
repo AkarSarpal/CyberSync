@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyber Aggregator Dashboard</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <header class="app-header">
+        <div class="logo">
+            <span class="shield">🛡️</span> Cyber<span class="highlight">Sync</span>
+        </div>
+        <div class="controls">
+            <button id="refreshBtn" class="refresh-btn">Refresh Feed</button>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="status-bar">
+            <h2>Latest Threat Intelligence</h2>
+            <p id="statusMsg">Loading data feeds...</p>
+        </div>
+        <div id="feedGrid" class="feed-grid">
+            <!-- News items injected here via JS -->
+        </div>
+    </main>
+
+    <script src="/app.js"></script>
+</body>
+</html>
